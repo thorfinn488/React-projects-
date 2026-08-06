@@ -55,9 +55,7 @@ npm run preview
 
 Run Oxlint across the project:
 
-```bash
-npm run lint
-```
+
 
 ## Available Scripts
 
